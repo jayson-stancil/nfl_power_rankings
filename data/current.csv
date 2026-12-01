@@ -1,33 +1,33 @@
 "Week","WeekLabel","Rank","Team","ABBREV","Rating","Deviation","Volatility","Record","RankChange","RatingChange","PreseasonRank"
-11,"Week 11",1,"Buffalo Bills","BUF",1804.6,122.5,0.06,"9-1",0,3.3,3
-11,"Week 11",2,"San Francisco 49ers","SF",1781.8,121.4,0.06,"9-1",0,29.1,11
-11,"Week 11",3,"Denver Broncos","DEN",1757.3,115.4,0.06,"8-2",0,11,4
-11,"Week 11",4,"Chicago Bears","CHI",1706.9,114.2,0.06,"8-2",0,11.8,9
-11,"Week 11",5,"Detroit Lions","DET",1691.4,113.9,0.06,"8-2",0,13.3,14
-11,"Week 11",6,"Kansas City Chiefs","KC",1666.3,120.1,0.06,"8-2",3,15.4,16
-11,"Week 11",7,"Seattle Seahawks","SEA",1635.5,114.2,0.06,"6-4",3,0,2
-11,"Week 11",8,"Minnesota Vikings","MIN",1625,116.1,0.06,"7-3",0,-26.5,18
-11,"Week 11",9,"Cincinnati Bengals","CIN",1607.2,113.7,0.06,"7-3",-3,-52.5,13
-11,"Week 11",10,"Los Angeles Rams","LA",1605.2,110.9,0.06,"6-4",1,0,1
-11,"Week 11",11,"Jacksonville Jaguars","JAX",1602.9,115.5,0.06,"7-3",-4,-52.4,10
-11,"Week 11",12,"New England Patriots","NE",1558,111.9,0.06,"5-5",1,0,6
-11,"Week 11",13,"Green Bay Packers","GB",1556.4,109.1,0.06,"6-4",1,0,17
-11,"Week 11",14,"Pittsburgh Steelers","PIT",1529.7,110.6,0.06,"6-4",-2,-52.9,20
-11,"Week 11",15,"New York Giants","NYG",1522.2,110.9,0.06,"6-3-1",1,48,24
-11,"Week 11",16,"Washington Commanders","WAS",1505.9,114.9,0.06,"4-5-1",1,53.7,25
-11,"Week 11",17,"Cleveland Browns","CLE",1487.5,111,0.06,"6-4",-2,0,31
-11,"Week 11",18,"Carolina Panthers","CAR",1465.9,110.6,0.06,"5-5",0,31.9,22
-11,"Week 11",19,"Houston Texans","HOU",1432.1,109.6,0.06,"4-6",4,26.5,7
-11,"Week 11",20,"Dallas Cowboys","DAL",1422.7,107.2,0.06,"5-6",2,16.9,15
-11,"Week 11",21,"Las Vegas Raiders","LV",1419.5,108.7,0.0599,"4-7",-2,-9.8,28
-11,"Week 11",22,"Tampa Bay Buccaneers","TB",1395.1,115.8,0.06,"3-7",-1,-13.7,19
-11,"Week 11",23,"Baltimore Ravens","BAL",1389.3,110.4,0.06,"4-7",-3,-31.8,5
-11,"Week 11",24,"New Orleans Saints","NO",1386.5,113.6,0.06,"3-7",0,-11.7,23
-11,"Week 11",25,"Philadelphia Eagles","PHI",1380.7,111.8,0.06,"3-7",3,54.1,8
-11,"Week 11",26,"Arizona Cardinals","ARI",1378.6,111.8,0.06,"3-8",-1,-13.4,30
-11,"Week 11",27,"Atlanta Falcons","ATL",1370,115.1,0.06,"3-7",-1,0,26
-11,"Week 11",28,"New York Jets","NYJ",1310.8,113.9,0.06,"3-8",2,38.3,29
-11,"Week 11",29,"Indianapolis Colts","IND",1310.5,108.8,0.06,"3-8",-2,-26.1,21
-11,"Week 11",30,"Los Angeles Chargers","LAC",1269.1,119.7,0.06,"1-9",-1,-42.7,12
-11,"Week 11",31,"Miami Dolphins","MIA",1208.3,129,0.06,"1-9",1,-3.6,32
-11,"Week 11",32,"Tennessee Titans","TEN",1202.5,122.3,0.06,"1-9",-1,-22.1,27
+12,"Week 12",1,"Buffalo Bills","BUF",1828.5,117.5,0.06,"10-1",0,23.9,3
+12,"Week 12",2,"San Francisco 49ers","SF",1804.7,116.6,0.06,"10-1",0,22.9,11
+12,"Week 12",3,"Chicago Bears","CHI",1738,109.5,0.06,"9-2",1,31.1,9
+12,"Week 12",4,"Denver Broncos","DEN",1704.5,112.1,0.06,"8-3",-1,-52.9,4
+12,"Week 12",5,"Detroit Lions","DET",1660.4,109.3,0.06,"8-3",0,-30.9,14
+12,"Week 12",6,"Kansas City Chiefs","KC",1643.3,115.4,0.06,"8-3",0,-23,16
+12,"Week 12",7,"Minnesota Vikings","MIN",1638.9,113,0.06,"8-3",1,13.9,18
+12,"Week 12",8,"Los Angeles Rams","LA",1632.2,107.1,0.06,"7-4",2,27.1,1
+12,"Week 12",9,"Cincinnati Bengals","CIN",1622.6,110.5,0.06,"8-3",0,15.4,13
+12,"Week 12",10,"Seattle Seahawks","SEA",1614.9,110.7,0.06,"6-5",-3,-20.6,2
+12,"Week 12",11,"Jacksonville Jaguars","JAX",1610.2,113.9,0.06,"8-3",0,7.3,10
+12,"Week 12",12,"Pittsburgh Steelers","PIT",1578.2,107.8,0.06,"7-4",2,48.6,20
+12,"Week 12",13,"New England Patriots","NE",1569.3,110,0.06,"6-5",-1,11.4,6
+12,"Week 12",14,"New York Giants","NYG",1537.4,107.8,0.06,"7-3-1",1,15.2,24
+12,"Week 12",15,"Green Bay Packers","GB",1530.2,105.6,0.06,"6-5",-2,-26.3,17
+12,"Week 12",16,"Washington Commanders","WAS",1528,110.6,0.06,"5-5-1",0,22.2,25
+12,"Week 12",17,"Carolina Panthers","CAR",1490.8,106.6,0.06,"6-5",1,24.9,22
+12,"Week 12",18,"Houston Texans","HOU",1458.8,105.5,0.06,"5-6",1,26.7,7
+12,"Week 12",19,"Las Vegas Raiders","LV",1454.8,104.9,0.0599,"5-7",2,35.3,28
+12,"Week 12",20,"Cleveland Browns","CLE",1450.4,107.2,0.06,"6-5",-3,-37,31
+12,"Week 12",21,"Philadelphia Eagles","PHI",1415.7,107.4,0.06,"4-7",4,35,8
+12,"Week 12",22,"Dallas Cowboys","DAL",1390.4,103.4,0.06,"5-7",-2,-32.3,15
+12,"Week 12",23,"New Orleans Saints","NO",1371.1,110.4,0.06,"3-8",1,-15.3,23
+12,"Week 12",24,"Tampa Bay Buccaneers","TB",1368,111.1,0.06,"3-8",-2,-27.2,19
+12,"Week 12",25,"Baltimore Ravens","BAL",1362.1,106.3,0.06,"4-8",-2,-27.1,5
+12,"Week 12",26,"Arizona Cardinals","ARI",1357.5,107.9,0.06,"3-9",0,-21.1,30
+12,"Week 12",27,"Atlanta Falcons","ATL",1356.3,112.5,0.06,"3-8",0,-13.8,26
+12,"Week 12",28,"New York Jets","NYJ",1334.3,109.7,0.06,"4-8",0,23.5,29
+12,"Week 12",29,"Indianapolis Colts","IND",1295.9,105.9,0.06,"3-9",0,-14.7,21
+12,"Week 12",30,"Los Angeles Chargers","LAC",1256.4,116.7,0.06,"1-10",0,-12.8,12
+12,"Week 12",31,"Tennessee Titans","TEN",1194.5,120.3,0.06,"1-10",1,-8.1,27
+12,"Week 12",32,"Miami Dolphins","MIA",1178.6,122.6,0.06,"1-10",-1,-29.7,32
